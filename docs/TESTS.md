@@ -17,3 +17,5 @@ This report covers local testing. Check the Actions and Releases tabs for curren
 ## Public website
 
 The [Pages run](https://github.com/droleba/Take-One/actions/runs/50500799302) passed validation and deployed successfully after Pages was enabled. Direct HTTPS requests to ten routes and 18 site assets at https://droleba.github.io/Take-One/ returned HTTP 200. All 28 responses matched the corresponding local production files byte for byte.
+
+The [3.2.1 release job](https://github.com/droleba/Take-One/actions/runs/50501586287) verified SHA-256 before publication. Downloading all three public release packages over HTTPS produced byte counts and SHA-256 hashes identical to the local originals. This check covers distribution integrity, not Windows execution.
