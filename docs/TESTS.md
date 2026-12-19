@@ -13,3 +13,7 @@
 ## Still requires publication or user hardware
 
 This report covers local testing. Check the Actions and Releases tabs for current deployment status. GitHub tests used intercepted responses. Confirm the live URL, API and real downloaded checksums after publishing. Native Windows, physical mobile devices, real Safari and manual screen reader testing were outside this website test run. Firefox needed an isolated local test environment with its content sandbox disabled to run in the container. This setting is not part of the site or the Actions workflow.
+
+## Public website
+
+The [Pages run](https://github.com/droleba/Take-One/actions/runs/50500799302) passed validation and deployed successfully after Pages was enabled. Direct HTTPS requests to ten routes and 18 site assets at https://droleba.github.io/Take-One/ returned HTTP 200. All 28 responses matched the corresponding local production files byte for byte.

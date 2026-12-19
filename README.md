@@ -1,6 +1,8 @@
 # Take One Screen Recorder
 
 Official website, documentation, screenshots, and Windows downloads for Take One Screen Recorder.
+**[Website](https://droleba.github.io/Take-One/)** · **[Download for Windows](https://droleba.github.io/Take-One/download/)** · [User guide](https://droleba.github.io/Take-One/documentation/) · [Releases](https://github.com/droleba/Take-One/releases)
+
 
 ![Take One capture panel on the product homepage](public/social.png)
 
